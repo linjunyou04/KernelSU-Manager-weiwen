@@ -29,7 +29,7 @@ class ModuleRepoViewModel(
         private const val TAG = "ModuleRepoViewModel"
     }
 
-    typealias RepoModule = me.weishu.kernelsu.data.model.RepoModule
+    typealias RepoModule = weiwen.ksuk.data.model.RepoModule
 
     private val _uiState = MutableStateFlow(ModuleRepoUiState())
     val uiState: StateFlow<ModuleRepoUiState> = _uiState.asStateFlow()
@@ -56,7 +56,7 @@ class ModuleRepoViewModel(
                     it.moduleName.contains(text, true) ||
                     it.authors.contains(text, true) ||
                     it.summary.contains(text, true) ||
-                    me.weishu.kernelsu.ui.util.HanziToPinyin.getInstance().toPinyinString(it.moduleName)
+                    weiwen.ksuk.ui.util.HanziToPinyin.getInstance().toPinyinString(it.moduleName)
                         .contains(text, true)
         }
     }

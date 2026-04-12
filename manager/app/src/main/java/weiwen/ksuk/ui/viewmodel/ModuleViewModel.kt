@@ -144,7 +144,7 @@ class ModuleViewModel(
         return modules.filter {
             it.id.contains(text, true) || it.name.contains(text, true) ||
                     it.description.contains(text, true) || it.author.contains(text, true) ||
-                    me.weishu.kernelsu.ui.util.HanziToPinyin.getInstance().toPinyinString(it.name)
+                    weiwen.ksuk.ui.util.HanziToPinyin.getInstance().toPinyinString(it.name)
                         .contains(text, true)
         }
     }

@@ -88,7 +88,7 @@ fun RebootDropdownItem(
     optionSize: Int,
     index: Int,
 ) {
-    me.weishu.kernelsu.ui.component.miuix.DropdownItem(
+    weiwen.ksuk.ui.component.miuix.DropdownItem(
         text = stringResource(id),
         optionSize = optionSize,
         onSelectedIndexChange = {

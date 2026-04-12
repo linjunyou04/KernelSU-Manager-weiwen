@@ -135,7 +135,7 @@ fun HomePagerMiuix(
                             WarningCard(
                                 stringResource(
                                     id = R.string.require_kernel_version,
-                                    state.ksuVersion ?: 0, me.weishu.kernelsu.Natives.MINIMAL_SUPPORTED_KERNEL
+                                    state.ksuVersion ?: 0, weiwen.ksuk.Natives.MINIMAL_SUPPORTED_KERNEL
                                 ),
                             )
                         }

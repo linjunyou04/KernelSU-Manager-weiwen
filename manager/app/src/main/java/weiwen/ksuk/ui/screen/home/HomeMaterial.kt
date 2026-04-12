@@ -100,7 +100,7 @@ fun HomePagerMaterial(
                 WarningCard(
                     stringResource(id = R.string.require_kernel_version,
                         state.ksuVersion ?: 0,
-                        me.weishu.kernelsu.Natives.MINIMAL_SUPPORTED_KERNEL
+                        weiwen.ksuk.Natives.MINIMAL_SUPPORTED_KERNEL
                     )
                 )
             }
@@ -578,7 +578,7 @@ private fun previewHomeScreenState(
     isSafeMode = isSafeMode,
     isLateLoadMode = isLateLoadMode,
     checkUpdateEnabled = false,
-    latestVersionInfo = me.weishu.kernelsu.ui.util.module.LatestVersionInfo(),
+    latestVersionInfo = weiwen.ksuk.ui.util.module.LatestVersionInfo(),
     currentManagerVersionCode = 10000,
     superuserCount = superuserCount,
     moduleCount = moduleCount,
